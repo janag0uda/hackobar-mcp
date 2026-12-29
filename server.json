@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.janag0uda/hackobar",
+  "title": "Hackobar",
+  "description": "AI news with original links and custom digests. ChatGPT only. Requires Hackobar Pro (US$5/month).",
+  "version": "2.0.0",
+  "websiteUrl": "https://hackobar.com/pro",
+  "icons": [
+    {
+      "src": "https://hackobar.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://hackobar-chatgpt-plugin.satya-3bf.workers.dev/v2/mcp"
+    }
+  ]
+}
